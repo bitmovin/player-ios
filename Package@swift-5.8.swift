@@ -16,19 +16,19 @@ let package = Package(
         ),
     ],
     dependencies: [
-        .package(url: "https://github.com/bitmovin/player-ios-core.git", exact: "3.132.0"),
+        .package(url: "https://github.com/bitmovin/player-ios-core.git", "3.132.1-rc.1"..."3.132.1"),
         .package(url: "https://github.com/bitmovin/bitmovin-analytics-collector-ios.git", from: "3.23.0"),
     ],
     targets: [
         .binaryTarget(
             name: "BitmovinPlayer",
-            url: "https://cdn.bitmovin.com/player/ios_tvos/3.132.0/BitmovinPlayer.zip",
-            checksum: "1896e81e1965fe94f5be7e04dd59fd1ccdfd3e930fe5e4dfcc64f8c9a26ee40b"
+            url: "https://cdn.bitmovin.com/player/ios_tvos/3.132.1-rc.1/BitmovinPlayer.zip",
+            checksum: "10d1d415dfa658bf5d44d0f1504c28f26c44311c22c29f29fe389931d0944392"
         ),
         .binaryTarget(
             name: "BitmovinPlayerAnalytics",
-            url: "https://cdn.bitmovin.com/player/ios_tvos/3.132.0/BitmovinPlayerAnalytics.zip",
-            checksum: "c76663a3346a4a84be0511e4eab3560ce2c40297e5122340caa581e17b0f7690"
+            url: "https://cdn.bitmovin.com/player/ios_tvos/3.132.1-rc.1/BitmovinPlayerAnalytics.zip",
+            checksum: "7adbaa2623ede8c65bf8b6439e7319d8c6e7d953fc821fd4edb07cd0e0e77011"
         ),
         .target(
             name: "BitmovinPlayerTarget",
